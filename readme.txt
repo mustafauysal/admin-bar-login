@@ -2,7 +2,7 @@
 Contributors: scribu, appthemes, m_uysl
 Tags: login, admin bar, toolbar, frontend login
 Requires at least: 5.8
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.2
 Stable tag: 1.1.1
 License: GPLv2 or later
