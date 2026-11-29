@@ -239,8 +239,8 @@ function admin_bar_login_get_redirect_url() {
 	}
 
 	if ( ! empty( $_SERVER['QUERY_STRING'] ) ) {
-		parse_str( wp_unslash( $_SERVER['QUERY_STRING'] ), $query_args );
-		$current_url = add_query_arg( $query_args, $current_url );
+		parse_str( wp_unslash( $_SERVER['QUERY_STRING'] ), $query_args ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Re-encoded below and validated by wp_validate_redirect().
+		$current_url = add_query_arg( urlencode_deep( $query_args ), $current_url );
 	}
 
 	/**
